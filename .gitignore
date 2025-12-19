@@ -1,0 +1,12 @@
+build/
+dist/
+nbproject/private/
+nbbuild/
+nbdist/
+*.class
+*.jar
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+Thumbs.db
+.DS_Store
+*.log
